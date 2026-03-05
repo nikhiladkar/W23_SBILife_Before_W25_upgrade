@@ -1,0 +1,196 @@
+﻿Uninstalling assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.InstallLog
+Removing EventLog source WAF_DataGenerator2005.
+Warning: The source WAF_DataGenerator2005 is not registered on the local machine.
+Service WAF_DataGenerator2005 is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: The specified service does not exist as an installed service
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.
+Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.InstallLog
+Installing service WAF_DataGenerator2005...
+Service WAF_DataGenerator2005 has been successfully installed.
+Creating EventLog source WAF_DataGenerator2005 in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.InstallLog
+Uninstalling assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.InstallLog
+Removing EventLog source WAF_DataGenerator2005.
+Service WAF_DataGenerator2005 is being removed from the system...
+Service WAF_DataGenerator2005 was successfully removed from the system.
+Attempt to stop service WAF_DataGenerator2005.
+Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.InstallLog
+Installing service WAF_DataGenerator2005...
+Service WAF_DataGenerator2005 has been successfully installed.
+Creating EventLog source WAF_DataGenerator2005 in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.InstallLog
+Uninstalling assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.InstallLog
+Removing EventLog source WAF_DataGenerator2005.
+Service WAF_DataGenerator2005 is being removed from the system...
+Service WAF_DataGenerator2005 was successfully removed from the system.
+Attempt to stop service WAF_DataGenerator2005.
+Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.InstallLog
+Installing service WAF_DataGenerator2005...
+Service WAF_DataGenerator2005 has been successfully installed.
+Creating EventLog source WAF_DataGenerator2005 in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.InstallLog
+Uninstalling assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\BIN\WAF_DataGeneratorUtility.InstallLog
+Removing EventLog source WAF_DataGenerator2005.
+Service WAF_DataGenerator2005 is being removed from the system...
+Service WAF_DataGenerator2005 was successfully removed from the system.
+Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Installing service WAF_DataGenerator2005...
+Service WAF_DataGenerator2005 has been successfully installed.
+Creating EventLog source WAF_DataGenerator2005 in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Installing service WAF_DataGenerator2005...
+Creating EventLog source WAF_DataGenerator2005 in log Application...
+Rolling back assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Restoring event log to previous state for source WAF_DataGenerator2005.
+Uninstalling assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Removing EventLog source WAF_DataGenerator2005.
+Service WAF_DataGenerator2005 is being removed from the system...
+Service WAF_DataGenerator2005 was successfully removed from the system.
+Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Installing service WAF_DataGenerator2005...
+Service WAF_DataGenerator2005 has been successfully installed.
+Creating EventLog source WAF_DataGenerator2005 in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Installing service WAF_DataGenerator2005...
+Creating EventLog source WAF_DataGenerator2005 in log Application...
+Rolling back assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Restoring event log to previous state for source WAF_DataGenerator2005.
+Uninstalling assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Removing EventLog source WAF_DataGenerator2005.
+Service WAF_DataGenerator2005 is being removed from the system...
+Service WAF_DataGenerator2005 was successfully removed from the system.
+Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Installing service WAF_DataGenerator2005...
+Service WAF_DataGenerator2005 has been successfully installed.
+Creating EventLog source WAF_DataGenerator2005 in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Uninstalling assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Removing EventLog source WAF_DataGenerator2005.
+Service WAF_DataGenerator2005 is being removed from the system...
+Service WAF_DataGenerator2005 was successfully removed from the system.
+Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog
+Installing service WAF_DataGenerator2005...
+Service WAF_DataGenerator2005 has been successfully installed.
+Creating EventLog source WAF_DataGenerator2005 in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.exe
+   i = 
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\Bin\WAF_DataGeneratorUtility.InstallLog

@@ -1,0 +1,9 @@
+/r:System.dll,System.Data.dll,System.Drawing.dll,System.Web.dll,System.XML.dll
+/rootnamespace:PbNIT
+/imports:Microsoft.VisualBasic,System.Data,System,System.Collections,System.Web,System.Drawing,System.Web.UI,System.Text,System.ComponentModel,System.Diagnostics,System.Web.Services,System.Web.Services.Protocols,System.Xml.Serialization
+/target:library
+
+/out:SMSService.dll
+"..\Web References\SMSService\SMSProxyCode.vb"
+"..\My Project\*.vb"
+

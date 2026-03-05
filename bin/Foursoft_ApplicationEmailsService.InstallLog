@@ -1,0 +1,120 @@
+﻿Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.InstallLog
+Installing service Foursoft_ApplicationEmailsService...
+Service Foursoft_ApplicationEmailsService has been successfully installed.
+Creating EventLog source Foursoft_ApplicationEmailsService in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.InstallLog
+Uninstalling assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.InstallLog
+Removing EventLog source Foursoft_ApplicationEmailsService.
+Service Foursoft_ApplicationEmailsService is being removed from the system...
+Service Foursoft_ApplicationEmailsService was successfully removed from the system.
+Installing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.InstallLog
+Installing service Foursoft_ApplicationEmailsService...
+Service Foursoft_ApplicationEmailsService has been successfully installed.
+Creating EventLog source Foursoft_ApplicationEmailsService in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\Whiz9_Foursoft\bin\Foursoft_ApplicationEmailsService.InstallLog
+Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.InstallLog
+Installing service Foursoft_ApplicationEmailsService...
+Service Foursoft_ApplicationEmailsService has been successfully installed.
+Creating EventLog source Foursoft_ApplicationEmailsService in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.InstallLog
+Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.InstallLog
+Installing service Foursoft_ApplicationEmailsService...
+Creating EventLog source Foursoft_ApplicationEmailsService in log Application...
+Rolling back assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Foursoft_ApplicationEmailsService.InstallLog
+Restoring event log to previous state for source Foursoft_ApplicationEmailsService.
+Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.InstallLog
+Installing service Foursoft_ApplicationEmailsService...
+Service Foursoft_ApplicationEmailsService has been successfully installed.
+Creating EventLog source Foursoft_ApplicationEmailsService in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.InstallLog
+Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.InstallLog
+Installing service Foursoft_ApplicationEmailsService...
+Creating EventLog source Foursoft_ApplicationEmailsService in log Application...
+Rolling back assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.InstallLog
+Restoring event log to previous state for source Foursoft_ApplicationEmailsService.
+Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.InstallLog
+Installing service Foursoft_ApplicationEmailsService...
+Creating EventLog source Foursoft_ApplicationEmailsService in log Application...
+Rolling back assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.InstallLog
+Restoring event log to previous state for source Foursoft_ApplicationEmailsService.
+Uninstalling assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.InstallLog
+Removing EventLog source Foursoft_ApplicationEmailsService.
+Service Foursoft_ApplicationEmailsService is being removed from the system...
+Service Foursoft_ApplicationEmailsService was successfully removed from the system.
+Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.InstallLog
+Installing service Foursoft_ApplicationEmailsService...
+Service Foursoft_ApplicationEmailsService has been successfully installed.
+Creating EventLog source Foursoft_ApplicationEmailsService in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Foursoft_ApplicationEmailsService.InstallLog

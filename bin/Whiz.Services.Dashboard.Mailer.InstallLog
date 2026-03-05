@@ -1,0 +1,80 @@
+﻿Uninstalling assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe.
+Installing assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe
+   logtoconsole = 
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe.
+Rolling back assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe
+   logtoconsole = 
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe.
+Installing assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe
+   logtoconsole = 
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe.
+Rolling back assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe
+   logtoconsole = 
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe.
+Installing assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe
+   logtoconsole = 
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe.
+Rolling back assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe
+   logtoconsole = 
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe.
+Installing assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe
+   logtoconsole = 
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe.
+Rolling back assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe
+   logtoconsole = 
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Dashboard.Mailer.exe.

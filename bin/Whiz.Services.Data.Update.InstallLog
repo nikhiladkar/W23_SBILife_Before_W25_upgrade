@@ -1,0 +1,18 @@
+﻿Installing assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Data.Update.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Data.Update.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Data.Update.exe
+   logtoconsole = 
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Data.Update.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Data.Update.exe.
+Rolling back assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Data.Update.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Data.Update.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Data.Update.exe
+   logtoconsole = 
+An exception occurred while trying to find the installers in the D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Data.Update.exe assembly.
+System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types. Retrieve the LoaderExceptions property for more information.
+Aborting installation for D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Data.Update.exe.

@@ -1,0 +1,2 @@
+@echo off
+vbc @APP_HelpdeskEnhancement_EmailSettings.rsp ..\Source\HelpdeskEnhancement\EmailSettings\*.vb /optimize+  /debug:pdbonly /out:APP_HelpdeskEnhancement_EmailSettings.dll /nowarn /warnaserror- 

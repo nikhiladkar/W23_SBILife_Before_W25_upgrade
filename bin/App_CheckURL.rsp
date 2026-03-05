@@ -1,0 +1,6 @@
+/r:ActiveReports.dll,ActiveReports.Design.dll,ActiveReports.HtmlExport.dll,ActiveReports.PdFExport.dll,ActiveReports.RtfExport.dll,ActiveReports.TextExport.dll,ActiveReports.TiffExport.dll,ActiveReports.Viewer.dll,ActiveReports.Web.dll,ActiveReports.Web.Design.dll,ActiveReports.XlsExport.dll,Whiz.Reports.dll,Whiz.Security.dll,Whiz.WebForms.dll,Whiz.WebForms.Caching.dll,Whiz.CommonFunctions.dll,Whiz.Reports.Common.dll,DundasWebChart.dll,Whiz.Reports.Dynamic.dll,Whiz.Security.ExceptionHandler.dll,Whiz.WebForms.UI.FileUpload.dll,FreeTextBox.dll,Whiz.WebForms.UI.Common.dll,Whiz.Graphs.Common.dll,Whiz.QueryBuilder.Common.dll,Whiz.Graphs.Radar.dll,Whiz.Reports.Caching.dll,System.dll,System.Data.dll,System.Drawing.dll,System.Web.dll,System.XML.dll,Whiz.WebForms.UI.Templates.dll,Whiz.WebForms.Templates.dll,Whiz.Utilities.Common.dll,RadMenu.dll,Whiz.WebForms.UI.Menu.dll,Whiz.Workflow.Caching.dll,Whiz.Workflow.dll
+/rootnamespace:PbNIT
+/imports:system,system.data,system.web,system.collections,Microsoft.VisualBasic,System.Web.UI.HTMLControls,System.Drawing,System.Web.UI.WebControls,System.Web.UI,System.Web.HttpContext,System.Configuration.AppSettingsReader
+/target:library
+/out:App_CheckURL.dll
+"..\My Project\AssemblyInfo.vb"

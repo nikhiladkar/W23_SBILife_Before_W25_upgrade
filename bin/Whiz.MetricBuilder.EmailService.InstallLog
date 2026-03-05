@@ -1,0 +1,11 @@
+﻿Uninstalling assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.EmailService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.EmailService.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.EmailService.InstallLog
+Removing EventLog source Whiz.MetricBuilder.EmailService.
+Warning: The source Whiz.MetricBuilder.EmailService is not registered on the local machine.
+Service Whiz.MetricBuilder.EmailService is being removed from the system...
+An exception occurred during the uninstallation of the System.ServiceProcess.ServiceInstaller installer.
+System.ComponentModel.Win32Exception: The specified service does not exist as an installed service
+An exception occurred while uninstalling. This exception will be ignored and the uninstall will continue. However, the application might not be fully uninstalled after the uninstall is complete.

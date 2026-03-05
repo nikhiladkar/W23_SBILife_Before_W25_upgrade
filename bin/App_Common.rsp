@@ -1,0 +1,7 @@
+/r:System.dll,System.Data.dll,System.Web.dll,Whiz.CommonFunctions.dll,Whiz.WebForms.Templates.dll,Whiz.fw.Connections.dll,vjslib.dll,APP_Workflow_email.dll,APP_Workflow.dll,Whiz.Workflow.Caching.dll,Whiz.Workflow.dll,APP_General.dll,Whiz.WebForms.UI.Templates.dll,Whiz.Security.ExceptionHandler.dll,Interop.ADODB.dll,Interop.CDO.dll,EASendMail.dll
+/target:Library
+/imports:System,System.Data,System.Web,System.Web.Mail,System.Text
+/rootnamespace:PbNIT
+/out:App_Common.dll
+..\Source\General\CommonFunction.vb
+"..\My Project\AssemblyInfo.vb"

@@ -1,0 +1,1 @@
+<%@ Page language="c#" AutoEventWireup="True" Inherits="WhizibleMSPAddinsServer.Authenticate" Codebehind="Authenticate.aspx.cs" %>

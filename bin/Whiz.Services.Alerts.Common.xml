@@ -1,0 +1,191 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Whiz.Services.Alerts.Common
+</name>
+</assembly>
+<members>
+<member name="P:Whiz.Services.Alerts.Common.My.Resources.Resources.ResourceManager">
+	<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member><member name="P:Whiz.Services.Alerts.Common.My.Resources.Resources.Culture">
+	<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member><member name="T:Whiz.Services.Alerts.Common.My.Resources.Resources">
+	<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member><member name="M:Whiz.Services.Alerts.Common.AlertService.InitAlertService">
+	<summary>
+ Method                : InitAlertService
+ Requirement Tag       : For WAF3_GEN_16
+ Description           : This method will be called from timer elapse handler of this windows service.
+                         It will initialize the required settings.
+ Assumptions           : None
+ Dependencies          : None
+ Author                : PushkarK
+ Created On            : 21-May-2008
+ Revisions             : 1
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Whiz.Services.Alerts.Common.AlertService.InitiateSMSWebService">
+	<summary>
+ Method                : InitiateSMSWebService
+ Requirement Tag       : For WAF3_GEN_16
+ Description           : This method will be called from OnStart method.
+                         It will initialize the web-service required for sending the SMS.
+ Assumptions           : Config file is present at appropriate location, and the settings for web-service
+                         as well as proxy, are available in it.
+ Dependencies          : None
+ Author                : PushkarK
+ Created On            : 21-May-2008
+ Revisions             : 1
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Whiz.Services.Alerts.Common.AlertService.FillConnectionsHashTable">
+	<summary>
+ Method                : FillConnectionsHashTable
+ Requirement Tag       : For WAF3_GEN_16
+ Description           : This method will be called from OnStart method.
+                         It will get the all-connections' info from web/app config and WAF_Connections.config.
+                         It will store the SMTP settings WRT those connections and fill the hashtable.
+ Assumptions           : Config files are present at appropriate location
+                         and the settings for connections are available there.
+ Dependencies          : None
+ Author                : PushkarK
+ Created On            : 21-May-2008
+ Revisions             : 0
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Whiz.Services.Alerts.Common.AlertService.AlertServiceTimer_Elapsed(System.Object,System.Timers.ElapsedEventArgs)">
+	<summary>
+ Method                : AlertServiceTimer_Elapsed
+ Requirement Tag       : For WAF3_GEN_16
+ Description           : This method will handle the System-Timer's elapsed-event.
+                         Main business logic is repeated by the use of timer.
+                         It will help in checking for available alerts and sending them, periodically.
+ Assumptions           : All the config settings required are already gathered.
+ Dependencies          : None
+ Author                : PushkarK
+ Created On            : 21-May-2008
+ Revisions             : 0
+ </summary>
+	<param name="sender">System.Object</param>
+	<param name="e">System.Timers.ElapsedEventArgs</param>
+	<remarks></remarks>
+</member><member name="M:Whiz.Services.Alerts.Common.AlertService.SendAlerts(System.String,System.String,System.Boolean)">
+	<summary>
+ Method                : SendAlerts
+ Requirement Tag       : For WAF3_GEN_16
+ Description           : Main business logic resides here.
+                         This method will check for the available alerts in the database
+                         WRT the connection info passed.
+                         It will loop through all the available alerts, and send those to the user.
+                         It will also call the method to modify those alerts, so as to chaneg Last and Next
+                         Update time.
+ Assumptions           : All the config settings required are already gathered.
+ Dependencies          : -
+ Author                : PushkarK
+ Created On            : 21-May-2008
+ Revisions             : 0
+ </summary>
+	<param name="ConnectionName">System.String</param>
+	<param name="ApplicationConnectionString">System.String</param>
+	<param name="UseSQL">System.Boolean</param>
+	<remarks></remarks>
+</member><member name="M:Whiz.Services.Alerts.Common.AlertService.GetMessageReplacements(System.String@,System.String@,System.Data.DataSet,System.Boolean)">
+	<summary>
+ Method                : GetMessageReplacements
+ Requirement Tag       : For WAF3_GEN_16
+ Description           : This method will populate the replacement values required for message
+ Parameters Affected   : SubjectReplacement , BodyReplacement 
+ Assumptions           : -
+ Dependencies          : -
+ Author                : PushkarK
+ Created On            : 28-May-2008
+ Revisions             : 
+ </summary>
+	<param name="SubjectReplacement">System.String</param>
+	<param name="BodyReplacement">System.String</param>
+	<param name="AlertDataSource">System.Data.DataSet</param>
+	<param name="UseAutoFormatting">System.Boolean</param>
+	<remarks></remarks>
+</member><member name="M:Whiz.Services.Alerts.Common.AlertService.SendEmailAlert(Whiz.Services.Alerts.Common.AlertService.EmailAlertArgs)">
+	<summary>
+ Method                : SendEmailAlert
+ Requirement Tag       : For WAF3_GEN_16
+ Description           : This function will send the mail and return True on successful submission.
+ Parameters Affected   : -
+ Assumptions           : All the config settings required are already gathered.
+ Dependencies          : -
+ Author                : PushkarK
+ Created On            : 21-May-2008
+ Revisions             : 0
+ </summary>
+	<param name="objEmailAlertArgs">EmailAlertArgs</param>
+	<returns>System.Boolean : Returns True on successful submission else False.</returns>
+	<remarks></remarks>
+</member><member name="M:Whiz.Services.Alerts.Common.AlertService.SendSMSAlert(Whiz.Services.Alerts.Common.AlertService.SMSAlertArgs)">
+	<summary>
+ Method                : SendSMSAlert
+ Requirement Tag       : For WAF3_GEN_16
+ Description           : This function will send the sms using SMSWebServie
+                         and return True on successful submission.
+ Assumptions           : All the config settings required are already gathered.
+ Dependencies          : -
+ Author                : PushkarK
+ Created On            : 21-May-2008
+ Revisions             : 1
+ </summary>
+	<param name="objSMSAlertArgs">SMSAlertArgs</param>
+	<returns>System.Boolean : Returns True on successful submission else False.</returns>
+	<remarks></remarks>
+</member><member name="M:Whiz.Services.Alerts.Common.AlertService.DelayForSMS">
+	<summary>
+ Method                : DelayForSMS
+ Requirement Tag       : For WAF3_GEN_16
+ Description           : This function will introduce delay for sending sms.
+ Dependencies          : -
+ Author                : PushkarK
+ Created On            : 21-May-2008
+ Revisions             : 0
+ </summary>
+	<remarks></remarks>
+</member><member name="M:Whiz.Services.Alerts.Common.AlertService.UpdateAlert(System.String,System.Int32,System.DateTime,System.DateTime,System.String,System.String,System.Boolean)">
+	<summary>
+ Method                : UpdateAlert
+ Requirement Tag       : For WAF3_GEN_16
+ Description           : This function will update the user-alert entry so as to schedule it for next execute/run.
+ Assumptions           : All the config settings required are already gathered.
+                         Connection String is valid.
+ Dependencies          : -
+ Author                : PushkarK
+ Created On            : 21-May-2008
+ Revisions             : 0
+ </summary>
+	<param name="UserAlertId">Used for updating entry</param>
+	<param name="ScheduleFrequency">Used for updating entry</param>
+	<param name="LastUpdateTime">Used for updating entry</param>
+	<param name="NextUpdateTime">Used for updating entry</param>
+	<param name="ConnectionName">Used for logging purpose</param>
+	<param name="ApplicationConnectionString">Used for updating entry and logging purpose</param>
+	<param name="UseSQL">Used for updating entry and logging purpose</param>
+	<remarks></remarks>
+</member><member name="T:Whiz.Services.Alerts.Common.AlertService.WAFConnectionInfo">
+	<summary>
+ Requirement Tag : For WAF3_GEN_16
+ Class Name      : WAFConnectionInfo
+ Purpose		    : This class is used to store the information about connection and related SMTP settings
+ Dependencies	: None
+ Author		    : PushkarK
+ Created On		: 21-May-2008
+ Revisions		:
+ </summary>
+	<remarks></remarks>
+</member>
+</members>
+</doc>

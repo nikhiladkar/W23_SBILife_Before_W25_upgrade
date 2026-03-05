@@ -1,0 +1,3 @@
+InstallUtil.exe /u WAF_DataGeneratorUtility_Foursoft.exe
+InstallUtil.exe /u Foursoft_ApplicationEmailsService.exe
+pause

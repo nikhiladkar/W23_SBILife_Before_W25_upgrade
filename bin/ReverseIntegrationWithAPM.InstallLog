@@ -1,0 +1,21 @@
+﻿Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\ReverseIntegrationWithAPM.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\ReverseIntegrationWithAPM.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\ReverseIntegrationWithAPM.InstallLog
+Installing service ReverseIntegrationWithAPM...
+Service ReverseIntegrationWithAPM has been successfully installed.
+Creating EventLog source ReverseIntegrationWithAPM in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\ReverseIntegrationWithAPM.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\ReverseIntegrationWithAPM.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\ReverseIntegrationWithAPM.InstallLog
+Uninstalling assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\ReverseIntegrationWithAPM.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\ReverseIntegrationWithAPM.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\ReverseIntegrationWithAPM.InstallLog
+Removing EventLog source ReverseIntegrationWithAPM.
+Service ReverseIntegrationWithAPM is being removed from the system...
+Service ReverseIntegrationWithAPM was successfully removed from the system.

@@ -1,0 +1,15 @@
+﻿Installing assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.ProcessExcelFiles.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.ProcessExcelFiles.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.ProcessExcelFiles.exe
+   logtoconsole = 
+Installing service WhizServicesProcessExcelFiles...
+Service WhizServicesProcessExcelFiles has been successfully installed.
+Creating EventLog source WhizServicesProcessExcelFiles in log Application...
+Committing assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.ProcessExcelFiles.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.ProcessExcelFiles.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.ProcessExcelFiles.exe
+   logtoconsole = 

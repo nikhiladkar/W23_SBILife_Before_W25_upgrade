@@ -1,0 +1,36 @@
+﻿Installing assembly 'C:\Inetpub\wwwroot\whiziblesem8_whiz3\bin\Whiz.Services.Alerts.Common.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\whiziblesem8_whiz3\bin\Whiz.Services.Alerts.Common.exe
+   logfile = C:\Inetpub\wwwroot\whiziblesem8_whiz3\bin\Whiz.Services.Alerts.Common.InstallLog
+Installing service Whiz.Services.Alerts.Common...
+Service Whiz.Services.Alerts.Common has been successfully installed.
+Creating EventLog source Whiz.Services.Alerts.Common in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\whiziblesem8_whiz3\bin\Whiz.Services.Alerts.Common.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\whiziblesem8_whiz3\bin\Whiz.Services.Alerts.Common.exe
+   logfile = C:\Inetpub\wwwroot\whiziblesem8_whiz3\bin\Whiz.Services.Alerts.Common.InstallLog
+Installing assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Alerts.Common.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Alerts.Common.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Alerts.Common.exe
+   logtoconsole = 
+Installing service Whiz.Services.Alerts.Common...
+Service Whiz.Services.Alerts.Common has been successfully installed.
+Creating EventLog source Whiz.Services.Alerts.Common in log Application...
+Committing assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Alerts.Common.exe'.
+Affected parameters are:
+   i = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Alerts.Common.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Alerts.Common.exe
+   logtoconsole = 
+Uninstalling assembly 'D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Alerts.Common.exe'.
+Affected parameters are:
+   logtoconsole = 
+   logfile = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Alerts.Common.InstallLog
+   assemblypath = D:\CUSTOMER\WhizSemUpgradeSolution\TestSolution\bin\Whiz.Services.Alerts.Common.exe
+Removing EventLog source Whiz.Services.Alerts.Common.
+Service Whiz.Services.Alerts.Common is being removed from the system...
+Service Whiz.Services.Alerts.Common was successfully removed from the system.

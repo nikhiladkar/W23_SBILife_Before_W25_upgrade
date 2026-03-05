@@ -1,0 +1,1 @@
+<%@ Page language="c#" AutoEventWireup="True" Inherits="WhizibleMSPAddinsServer.ServerSettings" Codebehind="ServerSettings.aspx.cs" %>

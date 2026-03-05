@@ -1,0 +1,65 @@
+﻿Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Whiz.MetricBuilder.GenerateData.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Whiz.MetricBuilder.GenerateData.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Whiz.MetricBuilder.GenerateData.InstallLog
+Installing service Whiz.MetricBuilder.GenerateData...
+Service Whiz.MetricBuilder.GenerateData has been successfully installed.
+Creating EventLog source Whiz.MetricBuilder.GenerateData in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Whiz.MetricBuilder.GenerateData.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Whiz.MetricBuilder.GenerateData.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\BIN\Whiz.MetricBuilder.GenerateData.InstallLog
+Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.InstallLog
+Installing service Whiz.MetricBuilder.GenerateData...
+Service Whiz.MetricBuilder.GenerateData has been successfully installed.
+Creating EventLog source Whiz.MetricBuilder.GenerateData in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.InstallLog
+Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.InstallLog
+Installing service Whiz.MetricBuilder.GenerateData...
+Creating EventLog source Whiz.MetricBuilder.GenerateData in log Application...
+Rolling back assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.InstallLog
+Restoring event log to previous state for source Whiz.MetricBuilder.GenerateData.
+Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.InstallLog
+Installing service Whiz.MetricBuilder.GenerateData...
+Creating EventLog source Whiz.MetricBuilder.GenerateData in log Application...
+Rolling back assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.InstallLog
+Restoring event log to previous state for source Whiz.MetricBuilder.GenerateData.
+Installing assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.InstallLog
+Installing service Whiz.MetricBuilder.GenerateData...
+Creating EventLog source Whiz.MetricBuilder.GenerateData in log Application...
+Rolling back assembly 'C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.exe
+   logfile = C:\Inetpub\wwwroot\WhizibleSEM11.0\bin\Whiz.MetricBuilder.GenerateData.InstallLog
+Restoring event log to previous state for source Whiz.MetricBuilder.GenerateData.

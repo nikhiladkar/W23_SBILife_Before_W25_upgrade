@@ -1,0 +1,9 @@
+/r:ActiveReports.dll,ActiveReports.Design.dll,ActiveReports.HtmlExport.dll,ActiveReports.PdFExport.dll,ActiveReports.RtfExport.dll,ActiveReports.TextExport.dll,ActiveReports.TiffExport.dll,ActiveReports.Viewer.dll,ActiveReports.Web.dll,ActiveReports.Web.Design.dll,ActiveReports.XlsExport.dll,Whiz.Reports.Caching.dll,Whiz.Reports.dll,Whiz.Reports.Common.dll,Whiz.Reports.Dynamic.dll,Whiz.Reports.Export.dll,Whiz.CommonFunctions.dll,RadMenu.dll,Whiz.Security.dll,Whiz.Security.ExceptionHandler.dll,Whiz.WebForms.Caching.dll,Whiz.WebForms.Templates.dll,Whiz.WebForms.UI.Templates.dll,Whiz.WebForms.dll,Whiz.WebForms.UI.Common.dll,Whiz.WebForms.UI.FileUpload.dll,Whiz.WebForms.UI.Menu.dll,DundasWebChart.dll,Whiz.Graphs.Common.dll,Whiz.Graphs.Radar.dll,FreeTextBox.dll,Whiz.QueryBuilder.Common.dll,System.dll,System.Data.dll,System.Drawing.dll,System.Web.dll,System.XML.dll,Whiz.Utilities.Common.dll,Whiz.App.CommonFunctions.dll,whiz.fw.WebForms.UI.Events.dll,Whiz.fw.WebForms.UI.dll,Whiz.Workflow.Email.dll,Whiz.WebForms.Navigation.dll,Whiz.fw.SaaS.UI.dll,Interop.ADODB.dll,Interop.ADOX.dll,Whiz.fw.Config.UI.dll,Whiz.fw.Connections.dll,Whiz.fw.Dashboards.UI.dll,Whiz.fw.Default.dll,Whiz.fw.General.dll,Whiz.fw.QueryBuilder.UI.dll,Whiz.fw.Reports.UI.dll,Whiz.fw.Workflow.UI.dll,Whiz.App.QueryBuilder.dll,Whiz.App.CommonFunctions.dll,DataExchangeLib.dll,Whiz.Workflow.Caching.dll
+
+
+/rootnamespace:PbNIT
+/imports:Microsoft.VisualBasic,System.Data,System,System.Collections,System.Web,System.Drawing,System.Web.UI.WebControls,System.Text,System.Web.UI.HtmlControls,System.Web.UI
+/target:library
+/out:App_Portal.dll
+
+"..\My Project\AssemblyInfo.vb"

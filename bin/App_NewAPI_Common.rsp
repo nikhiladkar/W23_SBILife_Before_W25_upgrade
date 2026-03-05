@@ -1,0 +1,15 @@
+/r:ActiveReports.dll,ActiveReports.Design.dll,ActiveReports.HtmlExport.dll,ActiveReports.PdfExport.dll,ActiveReports.RtfExport.dll,ActiveReports.TextExport.dll,ActiveReports.TiffExport.dll,ActiveReports.Viewer.dll,ActiveReports.Web.dll,ActiveReports.XlsExport.dll,Whiz.Reports.dll,ADODB.dll,Whiz.Security.dll,Whiz.WebForms.dll,Whiz.WebForms.Caching.dll,Whiz.CommonFunctions.dll,Whiz.Reports.Common.dll,DundasWebChart.dll,Whiz.Reports.Dynamic.dll,Whiz.Security.ExceptionHandler.dll,Whiz.WebForms.UI.FileUpload.dll,FreeTextBox.dll,Whiz.WebForms.UI.Common.dll,Whiz.Graphs.Common.dll,Whiz.QueryBuilder.Common.dll,Whiz.Graphs.Radar.dll,Registration.dll,Whiz.Reports.Caching.dll,System.dll,System.Data.dll,System.Drawing.dll,System.Web.dll,System.XML.dll,Whiz.WebForms.UI.Templates.dll,Whiz.WebForms.Templates.dll,Whiz.Utilities.Common.dll,Whiz.Security.Version.dll,Whiz.App.CommonFunctions.dll,Whiz.fw.Connections.dll,Whiz.fw.WebForms.UI.Events.dll,Whiz.Router.dll,vjslib.dll,App_PM.dll,App_Common.dll,APP_General.dll,Whiz.Workflow.Caching.dll,Whiz.Workflow.dll,APP_Workflow_email.dll,APP_Workflow.dll,SMSService.dll,Newtonsoft.Json.dll
+
+/rootnamespace:PbNIT
+/imports:Microsoft.VisualBasic,System.Data,System,System.Collections,System.Web,System.Drawing,System.Web.UI,System.Text,System.Collections.Generic,System.Configuration
+/target:library
+/out:App_NewAPI_Common.dll
+
+
+..\Source\IB\IB_CustomFieldMaintenance_New.aspx.vb
+..\Source\IB\IB_CustomFieldsMaintenance_New.aspx.vb
+..\Source\IB\IBIssueTypes_New.aspx.vb
+..\Source\PM\PM_CustomFieldMaintenance_New.aspx.vb
+
+"..\My Project\AssemblyInfo.vb"
+

@@ -1,0 +1,2 @@
+@echo off
+vbc @APP_Workflow.rsp ..\Source\Workflow\InheritedWorkFlowCommonList.aspx.vb ..\Source\Workflow\InheritedWorkFlowCommonPage.aspx.vb /out:APP_Workflow.dll /optimize+ /debug:pdbonly /nowarn /warnaserror-

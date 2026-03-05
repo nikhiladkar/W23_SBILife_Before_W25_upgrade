@@ -1,0 +1,1 @@
+InstallUtil.exe /u Whiz.Services.ProcessExcelFiles.exe

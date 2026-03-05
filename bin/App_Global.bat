@@ -1,0 +1,2 @@
+@echo off
+vbc /r:System.dll,System.Web.dll,System.Data.dll,Whiz.WebForms.Templates.dll,Whiz.WebForms.UI.Templates.dll,App_General.dll /imports:System,System.Data,System.Web,System.Web.UI,Microsoft.VisualBasic ..\Global.asax.vb /rootnamespace:PbNIT /target:library /out:App_Global.dll "..\My Project\AssemblyInfo.vb" /optimize+ /debug:pdbonly /nowarn /warnaserror-

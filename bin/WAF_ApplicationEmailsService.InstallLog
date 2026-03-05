@@ -1,0 +1,13 @@
+﻿Installing assembly 'C:\Inetpub\wwwroot\Whiziblesem8_Whiz3\bin\WAF_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiziblesem8_Whiz3\bin\WAF_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\Whiziblesem8_Whiz3\bin\WAF_ApplicationEmailsService.InstallLog
+Installing service WAF_ApplicationEmailsService...
+Service WAF_ApplicationEmailsService has been successfully installed.
+Creating EventLog source WAF_ApplicationEmailsService in log Application...
+Committing assembly 'C:\Inetpub\wwwroot\Whiziblesem8_Whiz3\bin\WAF_ApplicationEmailsService.exe'.
+Affected parameters are:
+   logtoconsole = 
+   assemblypath = C:\Inetpub\wwwroot\Whiziblesem8_Whiz3\bin\WAF_ApplicationEmailsService.exe
+   logfile = C:\Inetpub\wwwroot\Whiziblesem8_Whiz3\bin\WAF_ApplicationEmailsService.InstallLog

@@ -1,0 +1,2 @@
+@echo off
+vbc @App_NewAPI.rsp ..\Source\NewAPI\Email\*.vb ..\Source\NewAPI\Timesheet\*.vb ..\Source\NewAPI\TimesheetMobile\*.vb ..\Source\NewAPI\Dashboard\*.vb /optimize+  /debug:pdbonly /out:App_NewAPI.dll /nowarn /warnaserror- 

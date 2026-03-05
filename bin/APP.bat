@@ -1,0 +1,50 @@
+@echo off
+call App_AdvancedTimesheet.bat
+call APP_Common.bat
+call APP_CRM.bat 
+call App_CustomerDashBoard.bat
+call App_CustomerPortal.bat 
+call App_DB.bat
+call App_Default.bat
+call App_Demo.bat 
+call APP_DM.bat 
+call APP_DXU.bat
+call APP_EWF.bat 
+call APP_FA.bat 
+call APP_General.bat 
+call APP_Global.bat
+call APP_HOME.bat
+call APP_IB.bat
+call APP_KM.bat
+call APP_MetricBuilder.bat
+call APP_MetricDashboard.bat
+call APP_MultipleTab.bat
+call APP_PB.bat
+call APP_PB_Classes.bat
+call APP_PBNIT.bat
+call APP_PM.bat
+call APP_Portal.bat
+call APP_PRD.bat
+call APP_PRO.bat
+call APP_PT.bat
+call APP_PTS.bat
+call APP_PV.bat
+call APP_QC.bat
+call APP_QueryBuilder.bat
+call APP_ReportAndMetrics.bat
+call APP_RFI.bat
+call APP_RM.bat
+call APP_RPT.bat
+call APP_RT.bat
+call App_ShowPendingApprovals.bat
+call APP_SM.bat
+call APP_TCM.bat
+call APP_Timesheet.bat
+call APP_TimesheetReport.bat
+call APP_WO.bat
+call APP_WorkFlow.bat
+call APP_WorkFlow_Email.bat
+
+
+
+

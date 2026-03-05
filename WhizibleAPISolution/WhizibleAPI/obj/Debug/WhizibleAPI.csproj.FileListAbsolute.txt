@@ -1,0 +1,1108 @@
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csprojAssemblyReference.cache
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+D:\SajiU\MyWork\2018-19\Product\TimesheetNew\Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csprojAssemblyReference.cache
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+D:\Aniruddh\Aniruddh2\Clients\Whizible WebAPi\Solution\WhizibleAPISolution\WhizibleAPI\bin\Whiz.WebForms.Templates.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+G:\2019 - 20\Clients\Whizible2.0\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csprojAssemblyReference.cache
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csprojAssemblyReference.cache
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+G:\2019 - 20\Clients\AlleyTech\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csprojAssemblyReference.cache
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+D:\Dipali\Client\Base Latest Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csprojAssemblyReference.cache
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+H:\2020-21\Upgrade\Direction\Whizible20_Solution\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csprojAssemblyReference.cache
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+H:\2020-21\Upgrade\Alletech\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\EASendMail.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+H:\2020-21\Product\Whizible20_Base_Solution-Phase-2\Solution_Latest\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csprojAssemblyReference.cache
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\EASendMail.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.AssemblyReference.cache
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+D:\Nikhil Adkar\21-22\Whizible22\Q2\Aug\Whizible21.1\Solution\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\EASendMail.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.AssemblyReference.cache
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+D:\Nikhil Adkar\21-22\Whizible22 Internal and Vendor\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\EASendMail.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+D:\Nikhil Adkar\21-22\W23_Dev\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.AssemblyReference.cache
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\EASendMail.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.AssemblyReference.cache
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll.config
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\WhizibleAPI.pdb
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.exe.config
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csc.rsp
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.exe.config
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\csi.rsp
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.AppContext.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Collections.Immutable.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Console.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Compression.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.IO.Pipes.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Reflection.Metadata.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.AccessControl.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Claims.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Security.Principal.Windows.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.ValueTuple.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.exe.config
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\vbc.rsp
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\roslyn\VBCSCompiler.exe.config
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\EASendMail.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADODB.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Interop.ADOX.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Interop.CDO.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Owin.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Cors.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Core.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.AspNet.Identity.Owin.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Host.SystemWeb.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.Cookies.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.Owin.Security.OAuth.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\System.Net.Http.Formatting.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.Cors.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Newtonsoft.Json.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\System.Web.Http.WebHost.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.AssemblyReference.cache
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CoreCompileInputs.cache
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.csproj.CopyComplete
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.dll
+D:\Nikhil Adkar\23-24\23-24\Customer\SBI Life\WhizibleSEM\Soution\W23_Dev_ORG\WhizibleAPISolution\WhizibleAPI\obj\Debug\WhizibleAPI.pdb

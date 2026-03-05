@@ -1,0 +1,1 @@
+<%@ Page language="c#" Codebehind="ResourceInformation.aspx.cs" AutoEventWireup="True" Inherits="WhizibleMSPAddinsServer.ResourceActuals" %>

@@ -1,0 +1,41 @@
+﻿Public Class Requester_Customer_Client
+    'Inherits System.Web.UI.Page
+    Inherits WebPages.Template.WhizTemplate
+    Protected m_blnAddAccess As Boolean = False 'user has Add Access ?
+    Protected m_blnDeleteAccess As Boolean = False 'User has Delete Access ?
+    Protected m_blnEditAccess As Boolean = False 'User has Edit Access ?
+    Public m_blnViewAccess As Boolean = False 'User has View Access ?
+    Protected Sub Page_Load(ByVal sender As Object, ByVal e As System.EventArgs) Handles Me.Load
+        MyBase.ApplySecurity(True)
+        CreateGlobalObject()
+        MyBase.InitializeResources("Whizible2Resources.Source.Helpdesk.RequesterCustomer", "Whizible2Resources")
+    End Sub
+    Public Sub CreateGlobalObject()
+        Dim m_objGlobal As WebPages.Template.IGlobal
+        Dim m_objAccess As New WebPage.Templates.AccessRights
+        m_objAccess = New WebPage.Templates.AccessRights
+        'Commented & Added by Ajit L on 25 April 2025 for Session Timeout
+        ' Dim objGlobal As New WebPage.Templates.WhizGlobal(Session("strUserName").ToString, 36018, CType(Session("intPostID"), Integer), CType(Session("intUserID"), Integer), Session("LoginType").ToString())
+        ' m_objAccess.GetAccess(objGlobal)
+        'm_objGlobal = objGlobal
+        Dim objGlobal As WebPage.Templates.WhizGlobal
+        If Session("strUserName") IsNot Nothing AndAlso Session("intPostID") IsNot Nothing AndAlso Session("intUserID") IsNot Nothing AndAlso Session("LoginType") IsNot Nothing Then
+            objGlobal = New WebPage.Templates.WhizGlobal(Session("strUserName").ToString(), 36018, CType(Session("intPostID"), Integer), CType(Session("intUserID"), Integer), Session("LoginType").ToString())
+            m_objAccess.GetAccess(objGlobal)
+            m_objGlobal = objGlobal
+        Else
+            ' Handle session timeout or invalid session
+            Response.Redirect("../../../default.aspx")
+        End If
+        'End of Commented & Added by Ajit L on 25 April 2025 for Session Timeout
+        m_blnAddAccess = m_objAccess.Add 'If user has AddNew Access
+        m_blnDeleteAccess = m_objAccess.Delete 'If User has Delete Access
+        m_blnEditAccess = m_objAccess.Edit 'If user has Edit Access
+        m_blnViewAccess = m_objAccess.View 'If user has View Access
+
+        If m_blnAddAccess = True Or m_blnEditAccess = True Or m_blnDeleteAccess = True Then
+            m_blnViewAccess = True
+        End If
+    End Sub
+
+End Class
